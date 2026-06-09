@@ -56,6 +56,10 @@ O objetivo do trabalho é exercitar, na prática, os principais conceitos do fra
 - ✅ **Menu de navegação** entre as telas
 - ✅ **Persistência** dos dados no navegador via `localStorage` *(extra)*
 
+<img width="1915" height="872" alt="image" src="https://github.com/user-attachments/assets/491955b2-a081-4427-804c-a87975972978" />
+
+<img width="1918" height="791" alt="image" src="https://github.com/user-attachments/assets/832b4655-4ea9-483d-bf75-197e3e52f03d" />
+
 ---
 
 ## 🛠️ Tecnologias
